@@ -1,0 +1,14 @@
+public class F {
+
+    private int f = 42;
+
+    private String k = "init";
+
+    public Object rr() {
+        return null;
+    }
+
+    public long dd() {
+        return 99999;
+    }
+}
