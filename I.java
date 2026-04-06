@@ -1,4 +1,4 @@
-public class I {
+public class I extends null {
 
     private String a = "test";
 
@@ -16,11 +16,31 @@ public class I {
         return null;
     }
 
+    public void aa() {
+        System.out.println("Hello world!");
+    }
+
     public int cc() {
         return 42;
     }
 
-    public void aa() {
-        return;
+    public java.util.List<String> jj() {
+        return new java.util.ArrayList<String>();
+    }
+
+    public java.util.Random mm() {
+        return new java.util.Random();
+    }
+
+    public long ac() {
+        return 333;
+    }
+
+    public float ff() {
+        return 0;
+    }
+
+    public java.util.Set<Integer> ll() {
+        return new java.util.LinkedList<Integer>;
     }
 }

@@ -1,4 +1,4 @@
-public class J {
+public class J extends null {
 
     private byte c = 1;
 
@@ -22,5 +22,21 @@ public class J {
 
     public int hh() {
         return new java.util.Random(10).nextInt(10);
+    }
+
+    public Object pp() {
+        return this;
+    }
+
+    public long ac() {
+        return 333;
+    }
+
+    public int cc() {
+        return 42;
+    }
+
+    public void ab() {
+        System.out.println();
     }
 }

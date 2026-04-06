@@ -1,4 +1,4 @@
-public class E {
+public class E extends null {
 
     private long f = 4321;
 
@@ -12,6 +12,10 @@ public class E {
         System.out.println(getClass().getName());
     }
 
+    public long ac() {
+        return 111;
+    }
+
     public java.util.Random mm() {
         return new java.util.Random();
     }
@@ -20,7 +24,27 @@ public class E {
         return java.lang.Math.sqrt(13);
     }
 
-    public long ac() {
-        return 111;
+    public int ae() {
+        return java.lang.Math.abs(-7);
+    }
+
+    public int af() {
+        return -1;
+    }
+
+    public byte oo() {
+        return 1;
+    }
+
+    public java.util.List<String> jj() {
+        return new java.util.ArrayList<String>();
+    }
+
+    public java.lang.Class qq() {
+        return getClass();
+    }
+
+    public void ab() {
+        System.out.println();
     }
 }
