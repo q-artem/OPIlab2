@@ -11,16 +11,4 @@ public class F {
     public long dd() {
         return 99999;
     }
-
-    public Object pp() {
-        return this;
-    }
-
-    public double ee() {
-        return 0.000001;
-    }
-
-    public java.lang.Class qq() {
-        return getClass();
-    }
 }

@@ -11,16 +11,4 @@ public class I {
     public java.lang.Class qq() {
         return getClass();
     }
-
-    public Object rr() {
-        return null;
-    }
-
-    public int cc() {
-        return 42;
-    }
-
-    public void aa() {
-        return;
-    }
 }
