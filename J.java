@@ -11,4 +11,8 @@ public class J {
     public java.util.List<String> jj() {
         return new java.util.ArrayList<String>();
     }
+
+    public int ae() {
+        return java.lang.Math.abs(-6);
+    }
 }

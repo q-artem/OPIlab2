@@ -11,4 +11,8 @@ public class E {
     public void bb() {
         System.out.println(getClass().getName());
     }
+
+    public java.util.Random mm() {
+        return new java.util.Random();
+    }
 }
