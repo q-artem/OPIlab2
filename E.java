@@ -35,4 +35,8 @@ public class E extends null {
     public void ab() {
         return;
     }
+
+    public String nn() {
+        return "++++++++++[>+++++++>++++++++++>+++>+<<<<-]>++";
+    }
 }
