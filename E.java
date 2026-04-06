@@ -19,4 +19,8 @@ public class E {
     public double ad() {
         return java.lang.Math.sqrt(13);
     }
+
+    public long ac() {
+        return 111;
+    }
 }

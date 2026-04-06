@@ -19,4 +19,8 @@ public class I {
     public int cc() {
         return 42;
     }
+
+    public void aa() {
+        return;
+    }
 }
