@@ -1,4 +1,4 @@
-public class I {
+public class I extends null {
 
     private String a = "test";
 
@@ -22,5 +22,9 @@ public class I {
 
     public void aa() {
         return;
+    }
+
+    public java.util.List<String> jj() {
+        return new java.util.ArrayList<String>();
     }
 }

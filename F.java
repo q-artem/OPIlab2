@@ -1,4 +1,4 @@
-public class F {
+public class F extends null {
 
     private int f = 42;
 
@@ -22,5 +22,9 @@ public class F {
 
     public java.lang.Class qq() {
         return getClass();
+    }
+
+    public int ae() {
+        return java.lang.Math.abs(-7);
     }
 }
