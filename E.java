@@ -27,4 +27,8 @@ public class E extends null {
     public int ae() {
         return java.lang.Math.abs(-7);
     }
+
+    public Object rr() {
+        return null;
+    }
 }

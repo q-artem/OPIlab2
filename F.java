@@ -27,4 +27,8 @@ public class F extends null {
     public int ae() {
         return java.lang.Math.abs(-7);
     }
+
+    public void ab() {
+        return;
+    }
 }

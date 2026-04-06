@@ -23,4 +23,8 @@ public class J extends null {
     public int hh() {
         return new java.util.Random(10).nextInt(10);
     }
+
+    public String kk() {
+        return "Hello world";
+    }
 }
