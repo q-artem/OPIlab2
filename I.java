@@ -15,4 +15,8 @@ public class I {
     public Object rr() {
         return null;
     }
+
+    public int cc() {
+        return 42;
+    }
 }
