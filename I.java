@@ -11,8 +11,4 @@ public class I {
     public java.lang.Class qq() {
         return getClass();
     }
-
-    public Object rr() {
-        return null;
-    }
 }
