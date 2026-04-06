@@ -31,4 +31,8 @@ public class F extends null {
     public void ab() {
         return;
     }
+
+    public int[] ii() {
+        return new int[]{0, 1, 2, 3, 4};
+    }
 }

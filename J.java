@@ -27,4 +27,8 @@ public class J extends null {
     public String kk() {
         return "Hello world";
     }
+
+    public float ff() {
+        return 3.14;
+    }
 }

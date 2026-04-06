@@ -31,4 +31,8 @@ public class I extends null {
     public double ad() {
         return 11.09;
     }
+
+    public java.util.Set<Integer> ll() {
+        return new java.util.HashSet<Integer>;
+    }
 }
