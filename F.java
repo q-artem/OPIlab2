@@ -19,4 +19,8 @@ public class F {
     public double ee() {
         return 0.000001;
     }
+
+    public java.lang.Class qq() {
+        return getClass();
+    }
 }
